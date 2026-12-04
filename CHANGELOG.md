@@ -1,4 +1,10 @@
 # Changelog
+
+## 1.20.1 - 03/12/2026
+
+- Added the missing translations for **Broadcast actions**
+- Various bug fixes and improvements
+  
 ## <a href="https://github.com/toneiv/UbikiTouch/milestone/64">1.20.0</a> - 01/12/2026
 
 - New Actions: **Broadcast actions** - broadcast your own intents to control other apps or trigger external tools (see **Actions** / **Broadcast actions**)
