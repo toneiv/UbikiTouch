@@ -1,11 +1,16 @@
 # Changelog
 
+## 1.21.0 - 09/12/2026
+<!-- whats-new -->
+- Graphic redesign
+- Various bug fixes and improvements
+
 ## 1.20.1 - 03/12/2026
 
 - Added the missing translations for **Broadcast actions**
 - Various bug fixes and improvements
-  
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/64">1.20.0</a> - 01/12/2026
+
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/64?closed=1">1.20.0</a> - 01/12/2026
 
 - New Actions: **Broadcast actions** - broadcast your own intents to control other apps or trigger external tools (see **Actions** / **Broadcast actions**)
 - New option: the first and last handles of the slider can now be moved to leave an area without any action at the beginning and / or at the end of the menu (see **Menu actions**)
@@ -30,7 +35,7 @@
 
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/63">1.17.17</a> - 13/11/2026
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/63?closed=1">1.17.17</a> - 13/11/2026
 
 - Shortcuts and custom icons no longer revert to the default icon after a reboot or after some time on devices that automatically clear app caches (Xiaomi/POCO with HyperOS/MIUI, cleaner apps...)
 - Improvements in App shortcuts: more apps can now be used as shortcut actions, apps whose shortcut screen cannot work from the app are detected and disabled in the list
@@ -48,9 +53,9 @@
 
 - Bug fixes: under certain conditions and on certain devices, the user interface was not reactivated correctly when the screen was turned on
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/62">1.17.13</a> - 02/11/2026
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/62?closed=1">1.17.13</a> - 02/11/2026
 - Bug fixes: changes made to the way intent triggers are managed had broken the previous approach
-  
+
 ## 1.17.12 - 27/10/2026
 
 - New Action: **Temporarily disable triggers for Xms** (long click to modify the delay)
@@ -64,7 +69,7 @@
 - Improvements to Backup and Restore Management
 - Improvements in calibration wizard
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/61">1.17.11</a> - 06/10/2026
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/61?closed=1">1.17.11</a> - 06/10/2026
 
 - Added an option to set a time limit for the **Screenshot** action – see **Actions/Screenshot** (long press)
 - Bug fixes: root gestures would freeze and become unresponsive after a certain amount of time
@@ -74,16 +79,16 @@
 - Bug fixes: some default custom actions (per-app or general) were not being executed
 - Improved performance and reliability
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/60">1.17.10</a> - 24/09/2026
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/60?closed=1">1.17.10</a> - 24/09/2026
 - Improved synchronisation between the brightness slider and the system brightness slider
 - New option to fine-tune the synchronisation settings between the brightness slider and the system slider (see Volume and brightness sliders)
 - Fixed a bug affecting the long-press action on the trigger
-  
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/59">1.17.9</a> - 07/09/2026
+
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/59?closed=1">1.17.9</a> - 07/09/2026
 - Improvements to the management of the Root service
 - New languages: Turkish, Vietnamese
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/58">1.17.8</a> - 12/08/2026
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/58?closed=1">1.17.8</a> - 12/08/2026
 - New option : disable or enable the triggers when the notifications pane is open (see **Misc**)
 - Fixed a bug that prevented the multimedia volume slider from functioning correctly under HyperOS
 - Fixed a bug affecting the use of the "Show cursor left/right" shortcuts
@@ -98,7 +103,7 @@
 - Fixed : under certain circumstances, the screen might stop responding when using the volume or brightness slider
 - Update target API
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/57">1.17.6</a> - 27/07/2026
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/57?closed=1">1.17.6</a> - 27/07/2026
 
 - New option : display the current slider value (see **Volume and brightness sliders**)
 - New option : define slider background color and transparency (see **Volume and brightness sliders**)
@@ -116,7 +121,7 @@
 
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/56">1.17.3</a> - 22/07/2026
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/56?closed=1">1.17.3</a> - 22/07/2026
 
 - New option : define slider background color and transparency (see **Volume and brightness sliders**)
 
@@ -124,7 +129,7 @@
 
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/55">1.17.1</a> - 20/07/2026
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/55?closed=1">1.17.1</a> - 20/07/2026
 
 - New design of the sliders and possibility to choose orientation (see **Volume and brightness sliders**)
 - New option : display the app that has focus in the list of recent apps (see **Recent Apps**)
@@ -139,7 +144,7 @@
 - Fixed: the toggle tile was not available on some systems
 - Memory footprint and performance improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/54">1.16.13</a> - 12/06/2026
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/54?closed=1">1.16.13</a> - 12/06/2026
 
 - Fix: Shizuku actions were not working properly on specific versions of Android
 
@@ -176,8 +181,8 @@
 
 ## 1.16.6 - 14/04/2026
 - Fix : bug in recent apps
-  
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/53">1.16.5</a> - 13/04/2026
+
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/53?closed=1">1.16.5</a> - 13/04/2026
 
 - New Action: **Previous app** (root required)
 - New Action: **Recent apps** (root required)
@@ -187,7 +192,7 @@
 - Fix : some custom icons were displayed incorrectly
 - Fix : restoring preferences from a backup file could fail in certain circumstances
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/52">1.16.4</a> - 23/03/2026
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/52?closed=1">1.16.4</a> - 23/03/2026
 
 - Fixed a bug that prevented a custom action from being executed via a widget under certain conditions
 - Fixed a bug that prevented PIP from triggering when using the Home action
@@ -252,7 +257,7 @@
 
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/50">1.14.0</a> - 06/09/2024
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/50?closed=1">1.14.0</a> - 06/09/2024
 
 - Possibility of defining up to 5 actions and 5 sub-actions per menu instead of 4 previously (Pro version)
 - New "Trigger only" menu to use trigger actions only (Pro version)
@@ -278,7 +283,7 @@
 - Fixed a bug in importing from backup files
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/49">1.13.9</a> - 22/06/2023
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/49?closed=1">1.13.9</a> - 22/06/2023
 
 - Improved management of foldable Android devices
 
@@ -296,7 +301,7 @@
 - Fixed a bug in importing from backup files
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/48">1.13.5</a> - 23/05/2023
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/48?closed=1">1.13.5</a> - 23/05/2023
 
 - Various bug fixes and improvements
 
@@ -316,7 +321,7 @@
 
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/47">1.13.1</a> - 27/04/2023
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/47?closed=1">1.13.1</a> - 27/04/2023
 
 - Improved on-screen keyboard management
 - Improved screen rotation management
@@ -335,7 +340,7 @@
 - Fixed bugs in the "Temporarily disable triggers" actions
 - Support for themed icons on Android 13
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/46">1.12.13</a> - 06/12/2022
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/46?closed=1">1.12.13</a> - 06/12/2022
 
 - New Action: **Adjust Volume (System, Media, Notification, Ringtone or Alarm) with slider** (see **Media actions**)
 - New Action: **Adjust Brightness with slider** (see **Actions**)
@@ -348,7 +353,7 @@
 
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/45">1.12.11</a> - 12/09/2022
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/45?closed=1">1.12.11</a> - 12/09/2022
 
 - Improvement of the paste function
 - Clarification in the presentation of custom actions
@@ -367,7 +372,7 @@
 
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/44">1.12.7</a> - 27/06/2022
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/44?closed=1">1.12.7</a> - 27/06/2022
 
 - New Action: **Toggle Flashlight** (Android Marshmallow and up)
 - New Action: **Scroll backward** and **Scroll forward** : can be used for example to scroll through a web page
@@ -405,7 +410,7 @@
 
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/43">1.12.0</a> - 08/04/2022
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/43?closed=1">1.12.0</a> - 08/04/2022
 
 - New: auto click with pointer on first release after swipe (see **Auto Cursor** / **Behaviour** / **Auto click**)
 - New: auto click with pointer after each move (see **Auto Cursor** / **Behaviour** / **Auto click**)
@@ -437,13 +442,13 @@
 - Fixed: UbikiTouch now works on more system screens
 - New: Ability to specify the location of the cursor on the screen when using the "Show left/right cursor" shortcut (see https://ubikitouch.toneiv.eu/faq#intent02)
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/42">1.11.1</a> - 16/12/2021
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/42?closed=1">1.11.1</a> - 16/12/2021
 
 - New: **Recent applications menu** position : the position of the menu on the screen is now configurable (see **Recent Apps** / **Size and appearance**)
 - New: Action/application/shortcut selection screens are now filterable
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/41">1.11.0</a> - 08/12/2021
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/41?closed=1">1.11.0</a> - 08/12/2021
 
 - New: **Recent applications action** available: including the ability to set sound and vibration on click and long click, the ability to set a blacklist (application not to be displayed in the recent menu) as well as the ability to customise columns, rows and icon size
 - New: vibration and sound can be set for trigger (see **Misc** / **Trigger sound and vibration**)
@@ -460,7 +465,7 @@
 
 - Update **Google Play Billing Library** to 4.0.0
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/40">1.10.8</a> - 11/10/2021
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/40?closed=1">1.10.8</a> - 11/10/2021
 
 - Update Target **API level 30 (Android 11)**
 - New: possibility to fix delay for the **Previous App Native** action (see **Choose Action** / **Actions** / **Previous App Native** then long click)
@@ -469,7 +474,7 @@
 - New: Option to show the nav bar when keyboard is showing (see **Misc** / **Keyboard Behaviour**)
 - Fixed: backup and restore does not work for the fourth gesture set in the pro version
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/39">1.10.7</a> - 01/07/2021
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/39?closed=1">1.10.7</a> - 01/07/2021
 
 - New: possibility to reduce the long click delay of the cursor to 250 ms
 
@@ -493,7 +498,7 @@
 - Improved **Click & drag** functionality of the cursor
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/38">1.10.2</a> - 10/03/2021
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/38?closed=1">1.10.2</a> - 10/03/2021
 
 - New: possibility to customize angle for each menu item (see **Trigger** / **Menu actions**)
 - New: possibility to add a glowing halo effect on menu and/or tracker
@@ -501,7 +506,7 @@
 - Fixed: paste function should now work on **Samsung Android 11**
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/37">1.10.1</a> - 17/02/2021
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/37?closed=1">1.10.1</a> - 17/02/2021
 
 - New: possibility to add several independent triggers
 - New: possibility to assign click and/or long click action on triggers
@@ -515,7 +520,7 @@
 - Improvement in click, long click and drag detection with cursor
 - Fixed: missing translations available again
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/36">1.9.5</a> - 08/01/2021
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/36?closed=1">1.9.5</a> - 08/01/2021
 
 - New:  possibility to choose action on cursor long click (none, long click, click, remove cursor)
 - New:  possibility to choose action on cursor long click and drag (none, drag)
@@ -523,7 +528,7 @@
 - New : accessibility service for custom actions is no longer started automatically
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/35">1.9.4</a> - 02/01/2021
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/35?closed=1">1.9.4</a> - 02/01/2021
 
 - New : sound feedback can be added for click and/or long click on the menus (see **Misc** / **Sound and vibration**)
 - New : triggers can be set to remain in portrait mode position (see **Misc** / **Rotation behaviour**)
@@ -644,7 +649,7 @@
 - New:  ability to specify curve shape: follow the touch or static (see **Wave/Curve settings** / **Animation**)
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/33">1.6.0</a> - 06/07/2020
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/33?closed=1">1.6.0</a> - 06/07/2020
 
 - New: ability to duplicate settings from one side to another (see **Trigger** / **Template**)
 - New: ability to define action on double click on the tracker
@@ -659,7 +664,7 @@
 - New:  min delay for disapperance of cursor set to 200ms
 - New: 2 shortcuts, show cursor left and show cursor right
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/32">1.5.2</a> - 29/06/2020
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/32?closed=1">1.5.2</a> - 29/06/2020
 
 - Fixed: enhanced precision when dragging the cursor
 - Fixed: prevents accidental clicks when dragging the cursor
@@ -672,7 +677,7 @@
 
 - Fixed: the cursor did not display correctly in landscape mode
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/31">1.5.0</a> - 23/06/2020
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/31?closed=1">1.5.0</a> - 23/06/2020
 
 - New: possibility to choose the sensitivity to cursor movement
 - New: possibility to display the menu even if only one submenu is defined
@@ -708,7 +713,7 @@
 - New: cursor is now available in free version with limited features
 - Fixed: add **Google Pay** exception
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/30">1.4.6</a> - 26/05/2020
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/30?closed=1">1.4.6</a> - 26/05/2020
 
 - New: 3s countdown in the tracker before disappearance
 - New: trail effect on cursor
@@ -740,7 +745,7 @@
 
 - Fixed: second action swipe and hold was not working correctly
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/29">1.4.1</a> - 21/04/2020
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/29?closed=1">1.4.1</a> - 21/04/2020
 
 - New: adjustable cursor size
 - New: visualization of triggers while modifying their appearance
@@ -763,17 +768,17 @@
 
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/28">1.3.5</a> - 30/03/2020
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/28?closed=1">1.3.5</a> - 30/03/2020
 
 - Fixed: under certain conditions, the **Pie menu** was not correctly released after use
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/27">1.3.4</a> - 24/03/2020
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/27?closed=1">1.3.4</a> - 24/03/2020
 
 - New: online FAQ available in Help Screen
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/26">1.3.3</a> - 21/03/2020
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/26?closed=1">1.3.3</a> - 21/03/2020
 
 - Fixed: launch action based on distance functionality was broken for some configurations
 - Fixed: improved ui to enable/disable some permissions
@@ -782,14 +787,14 @@
 - Fixed: media actions for **Generic Music Player** fixed, they work now for all players
 - Fixed: inconsistency in min value for drag tension in animation settings
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/25">1.3.1</a> - 12/02/2020
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/25?closed=1">1.3.1</a> - 12/02/2020
 
 - Fixed: incorrectly displayed message **This feature is not supported** for some actions
 - Fixed: app unexpectedly getting killed in the background with some Samsung devices
 - Fixed: stronger tile management
 - New: 4 actions instead of 3 configurable in menus
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/24">1.3.0</a> - 04/02/2020
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/24?closed=1">1.3.0</a> - 04/02/2020
 
 - Fixed: with some devices, the application did not start at boot time even though it was configured for
 - Fixed: with some devices, the service was unexpectedly killed when leaving the application
@@ -802,7 +807,7 @@
 - New: root implementation for managing permissions
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/23">1.2.6</a> - 08/01/2020
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/23?closed=1">1.2.6</a> - 08/01/2020
 
 - Fixed: fixed an error preventing to export the bin file of the actions
 - Fixed: the triggers were sometimes inaccessible in immersive mode with the hidden navbar, now all triggers are available when using applications such as YouTube, Netflix, …
@@ -836,7 +841,7 @@
 
 - Fixed: crash during fresh installation
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/22">1.2.0</a> - 31/10/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/22?closed=1">1.2.0</a> - 31/10/2019
 
 - New: detection of clicks on the trigger zone and propagation to the elements below
 - New: option to block physical buttons
@@ -847,7 +852,7 @@
 - Updated ui with latest Material specification
 - Fixed: lowered auto-trigger threshold
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/21">1.0.0</a> - 08/10/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/21?closed=1">1.0.0</a> - 08/10/2019
 
 - Improved stability and performances
 - New: option to vibrate on short press
@@ -857,7 +862,7 @@
 - New: option to edit actions to change type (**click**, **long click**, **swipe**), duration or coordinates
 - New: option to copy action as child or sibling
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/20">0.9.18</a> - 05/09/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/20?closed=1">0.9.18</a> - 05/09/2019
 
 - New: wildcards can be used in actions to identify resources (edit icon on text action)
 - New: shortcuts to show/hide Navigation Bar
@@ -866,16 +871,16 @@
 - Fixed: UbikiTouch enables itself while switching rotation
 - Various bug fixes and improvements
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/19">0.9.17</a> - 03/08/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/19?closed=1">0.9.17</a> - 03/08/2019
 
 - Fixed: height of bottom menu was not correctly calculated after toggling navbar
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/18">0.9.16</a> - 03/08/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/18?closed=1">0.9.16</a> - 03/08/2019
 
 - Fixed: bug in intro with Chinese translation
 - New: shortcut to toggle navbar
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/17">0.9.15</a> - 02/08/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/17?closed=1">0.9.15</a> - 02/08/2019
 
 - Fixed: bottom trigger was not disabled on certains circonstances
 - Fixed: rare exception while updating trigger view
@@ -885,26 +890,26 @@
 - New: tile to hide/show navbar
 - New: Chinese translation thanks to Ein Verne &lt;i@einverne.info&gt;
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/16">0.9.14</a> - 18/07/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/16?closed=1">0.9.14</a> - 18/07/2019
 
 - Fixed: shortcut actions was not correctly saved
 - New: ability to define default action for each application
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/15">0.9.13</a> - 10/07/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/15?closed=1">0.9.13</a> - 10/07/2019
 
 - Fixed: rare crash with Pie Menu
 - Fixed: some devices recognized as emulator
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/14">0.9.12</a> - 08/07/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/14?closed=1">0.9.12</a> - 08/07/2019
 
 - Fixed: Actions were deleted when importing settings
 - Various bug fixes
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/13">0.9.11</a> - 06/07/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/13?closed=1">0.9.11</a> - 06/07/2019
 
 - Fixed: "prevent bottom keyboard conflicts" could not be disabled
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/12">0.9.10</a> - 01/07/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/12?closed=1">0.9.10</a> - 01/07/2019
 
 - New: presets available to define triggers and menu in one click
 - New: ability to choose the menu origin point: contact point, screen center or trigger center
@@ -920,63 +925,63 @@
 - Fixed: trigger area appeared for a short period of time on restart although autostart is disabled
 - Various bug fixes
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/11">0.9.7</a> - 14/06/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/11?closed=1">0.9.7</a> - 14/06/2019
 
 - Fixed: rare exception when trigger area is moved with keyboard
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/10">0.9.6</a> - 13/06/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/10?closed=1">0.9.6</a> - 13/06/2019
 
 - Fixed: trigger area length getting increased when keyboard is opened
 - Fixed: russian translation not recognized
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/9">0.9.5</a> - 13/06/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/9?closed=1">0.9.5</a> - 13/06/2019
 
 - Russian translation thanks to Игорь Иринин <vinodel73@gmail.com>
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/8">0.9.4</a> - 12/06/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/8?closed=1">0.9.4</a> - 12/06/2019
 
 - "Recent apps" fixed to be faster
-- Added shortcuts to make automation functions accessible to third-party applications 
+- Added shortcuts to make automation functions accessible to third-party applications
 - Various corrections in translations
 - Fixed for "Protected Apps" setting on Huawei phones
 - Various bug fixes
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/7">0.9.3</a> - 07/06/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/7?closed=1">0.9.3</a> - 07/06/2019
 
 - Fixed for rare crash in "Wave menu"
 - Fixed for rare crash while saving data in db
 - Various bug fixes
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/6">0.9.2</a> - 03/06/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/6?closed=1">0.9.2</a> - 03/06/2019
 
 - Default edge height ratio change from 80% to 60% to avoid faulty interaction with keyboard
 - Improved configuration and management of night mode
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/5">0.9.1</a> - 31/05/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/5?closed=1">0.9.1</a> - 31/05/2019
 
 - New Action: Lock screen (Android Pie and up)
 - New Action: Take screenshot (Android Pie and up)
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/4">0.9.0</a> - 28/05/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/4?closed=1">0.9.0</a> - 28/05/2019
 
 - New Toggle Action: Auto brightness on off
 - New Media Action: Open volume dialogue
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/3">0.8.6</a> - 20/05/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/3?closed=1">0.8.6</a> - 20/05/2019
 
 - Bug fixes for Oppo and Huawei in System Manager access
 - Corrected tablet device compatibility
 - Edited home icon
 - Various bug fixes
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/2">0.8.5</a> - 17/05/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/2?closed=1">0.8.5</a> - 17/05/2019
 
 - Back button added to the tutorial
 - More explicit transparency settings
 - Gestures now works in Settings app
 - Quick Settings added
 
-## <a href="https://github.com/toneiv/UbikiTouch/milestone/1">0.8.4</a> - 13/05/2019
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/1?closed=1">0.8.4</a> - 13/05/2019
 
 - Options availability in the free version
 - Bug fixes and performance improvements
