@@ -7,6 +7,16 @@ UbikiTouch allow you to improve all your applications by swiping the edges of yo
 
 See full presentation on the [**Play Store**](https://play.google.com/store/apps/details?id=eu.toneiv.ubktouch)
 
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=eu.toneiv.ubktouch">
+    <img src=".github/images/get-it-on-google-play.svg" alt="Get it on Google Play" height="60">
+  </a>
+  &nbsp;&nbsp;
+  <img src=".github/images/works-with-shizuku.png" alt="Works with Shizuku" height="60">
+  &nbsp;&nbsp;
+  <img src=".github/images/works-with-root.png" alt="Works with Root" height="60">
+</p>
+
 # Issues
 Here you can view existing feature requests and bug reports or contribute with your ideas. Make sure to read the rules below before submitting new issues.
 
