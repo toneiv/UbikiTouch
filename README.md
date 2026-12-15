@@ -12,9 +12,13 @@ See full presentation on the [**Play Store**](https://play.google.com/store/apps
     <img src=".github/images/get-it-on-google-play.svg" alt="Get it on Google Play" height="60">
   </a>
   &nbsp;&nbsp;
-  <a><img src=".github/images/works-with-shizuku.png" alt="Works with Shizuku" height="60"></a>
+  <a href="https://github.com/toneiv/UbikiTouch">
+    <img src=".github/images/works-with-shizuku.png" alt="Works with Shizuku" height="60">
+  </a>
   &nbsp;&nbsp;
-  <a><img src=".github/images/works-with-root.png" alt="Works with Root" height="60"></a>
+  <a href="https://github.com/toneiv/UbikiTouch">
+    <img src=".github/images/works-with-root.png" alt="Works with Root" height="60">
+  </a>
 </p>
 
 # Issues
