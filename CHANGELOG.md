@@ -1,5 +1,24 @@
 # Changelog
 
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/66?closed=1">1.23.0</a> - 28/12/2026
+<!-- whats-new -->
+- New Actions: **Custom Root actions**, **Custom Shizuku actions** - ability to define your own actions using either Shizuku or Root (see **Actions** / **My actions**)
+- New Action: **Media sound on/off** - mutes or unmutes the sound of videos and music (see **Actions** / **System** / **Toggle**)
+- New setting: **Fling sensitivity** - adjusts how easily the tracker is flung away (see the cursor **Fling** settings)
+- New design of the **Menu actions** and **Trigger actions** settings: the actions and their angles are displayed around the trigger on a drawing of a phone
+- New design of the recording of **Custom actions**: the actions found are outlined on the screen, touch actions are recorded with simple **Cancel** and **Save** buttons
+- Fixed: slow clicks and double clicks on the trigger were ignored when a **Double click** action was set
+- Various bug fixes and improvements
+
+## <a href="https://github.com/toneiv/UbikiTouch/milestone/65?closed=1">1.22.0</a> - 14/12/2026
+<!-- whats-new -->
+- New Action: **Favorite Apps** - set your favorite apps to be displayed in a grid (see **Actions** / **System** / **Navigation**)
+- Various bug fixes and improvements
+
+## 1.21.1 - 11/12/2026
+
+- Various bug fixes and improvements
+  
 ## 1.21.0 - 09/12/2026
 <!-- whats-new -->
 - Graphic redesign
